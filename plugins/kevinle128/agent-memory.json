@@ -3,11 +3,11 @@
   "artifact": {
     "kind": "git",
     "remote": "https://github.com/kevinle128/paseo-agent-memory.git",
-    "commit": "732c99ed67e89ee844f0f8f1ce2a1494a499bb7b"
+    "commit": "ebd6ee21f36576863e239ab6f316321f2489760a"
   },
   "repository": {
     "url": "https://github.com/kevinle128/paseo-agent-memory",
-    "commit": "732c99ed67e89ee844f0f8f1ce2a1494a499bb7b"
+    "commit": "ebd6ee21f36576863e239ab6f316321f2489760a"
   },
   "categories": [
     "utils"
@@ -15,5 +15,5 @@
   "submittedAt": "2026-11-22T14:59:54Z",
   "submittedBy": "kevinle128",
   "publishedAt": "2026-11-22T14:59:54Z",
-  "reviewedAt": "2026-12-03T17:23:08Z"
+  "reviewedAt": "2026-12-06T07:13:23Z"
 }
