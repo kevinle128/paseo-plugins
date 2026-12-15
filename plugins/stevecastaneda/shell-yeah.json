@@ -3,9 +3,9 @@
   "artifact": {
     "kind": "npm",
     "package": "@stevecastaneda/paseo-shell-yeah",
-    "version": "1.2.3",
-    "resolved": "https://registry.npmjs.org/@stevecastaneda/paseo-shell-yeah/-/paseo-shell-yeah-1.2.3.tgz",
-    "integrity": "sha512-8/4UOF/fWBndqpNFwYPVVxpjqZ8ORB8sg0ujGwPKvTj0gxmb7sD48gTMIqrZWmhyosyyv6/RrO8OA20zUe4v3g=="
+    "version": "1.5.1",
+    "resolved": "https://registry.npmjs.org/@stevecastaneda/paseo-shell-yeah/-/paseo-shell-yeah-1.5.1.tgz",
+    "integrity": "sha512-p3nEdNrGEAsQsfH1ssJwA8tjbJhTs4kJLatF13WuTT8Dj+WHtC5efNAglpYurnMrz860DOzjtBNLTSVBsAvErQ=="
   },
   "repository": {
     "url": "https://github.com/stevecastaneda/paseo-plugins/tree/HEAD/shell-yeah"
@@ -16,5 +16,5 @@
   "submittedAt": "2026-10-19T13:18:48Z",
   "submittedBy": "stevecastaneda",
   "publishedAt": "2026-10-19T13:33:47Z",
-  "reviewedAt": "2026-10-24T19:37:29Z"
+  "reviewedAt": "2026-12-15T13:43:15Z"
 }
