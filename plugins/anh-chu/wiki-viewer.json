@@ -3,9 +3,9 @@
   "artifact": {
     "kind": "npm",
     "package": "paseo-wiki-viewer",
-    "version": "0.1.2",
-    "resolved": "https://registry.npmjs.org/paseo-wiki-viewer/-/paseo-wiki-viewer-0.1.2.tgz",
-    "integrity": "sha512-zjDp4hgix2TeECn0livmsw4+zROzApXPbttBILvgqXv8akv70PNbYUwA57tpb4dRq7zdSQD2tbnbZN/jYm7tQQ=="
+    "version": "0.2.1",
+    "resolved": "https://registry.npmjs.org/paseo-wiki-viewer/-/paseo-wiki-viewer-0.2.1.tgz",
+    "integrity": "sha512-hhplcywu4aA/mb/AczsV3SZLMth6KwWoKe4UdVm3bIG3sbEcQfrptZTgYByuddeHceeZ546p8z3MMBrqJlzHgA=="
   },
   "repository": {
     "url": "https://github.com/anh-chu/paseo-wiki-viewer"
@@ -18,5 +18,5 @@
   "submittedAt": "2026-10-19T04:49:09Z",
   "submittedBy": "anh-chu",
   "publishedAt": "2026-10-19T09:36:31Z",
-  "reviewedAt": "2026-10-27T10:42:12Z"
+  "reviewedAt": "2026-12-15T13:22:23Z"
 }
