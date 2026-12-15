@@ -3,12 +3,13 @@
   "artifact": {
     "kind": "npm",
     "package": "@koinzhang/paseo-plugin-commands",
-    "version": "0.1.0",
-    "resolved": "https://registry.npmjs.org/@koinzhang/paseo-plugin-commands/-/paseo-plugin-commands-0.1.0.tgz",
-    "integrity": "sha512-5PGX3blnyGoQVzyVxLv39ZuZFip283XYsBefxtscNcvNtbgI82+vaCVRN2a49+RjxZRuqzdFJZtNxEp57Gt1xQ=="
+    "version": "0.3.0",
+    "resolved": "https://registry.npmjs.org/@koinzhang/paseo-plugin-commands/-/paseo-plugin-commands-0.3.0.tgz",
+    "integrity": "sha512-yyxfg0B7eAu/oT98Ww2ALeFjx8oZwhDlkEsh0OpWuYR3U1PnbsGrUz5uJZQr7fnNOPUGiVXN1EES0G1ugtAfUw=="
   },
   "repository": {
-    "url": "https://github.com/koinzhang/paseo-plugins/tree/HEAD/commands"
+    "url": "https://github.com/koinzhang/paseo-plugins/tree/HEAD/commands",
+    "commit": "9cc7801e17247cb20a17c133d687aaa971da4f94"
   },
   "categories": [
     "utils"
@@ -16,7 +17,7 @@
   "submittedAt": "2026-09-28",
   "submittedBy": "koinzhang",
   "publishedAt": "2026-09-28",
-  "reviewedAt": "2026-09-28",
+  "reviewedAt": "2026-12-15T13:31:42Z",
   "listing": {
     "media": [
       "https://raw.githubusercontent.com/koinzhang/paseo-plugins/8369d5710e27ccfe769b665416be1e62b21862bf/commands/images/commands-1.png",
