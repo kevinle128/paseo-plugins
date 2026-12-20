@@ -3,13 +3,13 @@
   "artifact": {
     "kind": "npm",
     "package": "@omercnet/paseo-pr-radar",
-    "version": "3.1.1",
-    "resolved": "https://registry.npmjs.org/@omercnet/paseo-pr-radar/-/paseo-pr-radar-3.1.1.tgz",
-    "integrity": "sha512-e5JJcRtkOkGMvIsUQR7W2Zpc6di+6gaP98nfI9RTav6dEW13JtFuswxGwqee+6UOcUF9X6L8azh55FkCxcuXtw=="
+    "version": "4.0.1",
+    "resolved": "https://registry.npmjs.org/@omercnet/paseo-pr-radar/-/paseo-pr-radar-4.0.1.tgz",
+    "integrity": "sha512-hdW6zeJTA+2B2Z1MHihJqF00j2AW9K6vXAYi3DeLaP8UlwE6sPkTwhLQTcM+OuZIa7JnOKK2pXSdRUKToHx8dQ=="
   },
   "repository": {
     "url": "https://github.com/omercnet/paseo-plugins/tree/HEAD/pr-radar",
-    "commit": "f1048d3cfa527a2c489fad2d1cdb799af6d8d2d1"
+    "commit": "c5195682c128b87c49148bb157c365bfaad88332"
   },
   "categories": [
     "git"
@@ -17,7 +17,7 @@
   "submittedAt": "2026-09-08",
   "submittedBy": "omercnet",
   "publishedAt": "2026-09-08",
-  "reviewedAt": "2026-10-27T21:27:26Z",
+  "reviewedAt": "2026-12-20T20:38:57Z",
   "listing": {
     "name": "PR Radar",
     "media": [
