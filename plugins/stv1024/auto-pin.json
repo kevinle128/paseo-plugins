@@ -3,13 +3,13 @@
   "artifact": {
     "kind": "npm",
     "package": "paseo-auto-pin",
-    "version": "0.6.0",
-    "resolved": "https://registry.npmjs.org/paseo-auto-pin/-/paseo-auto-pin-0.6.0.tgz",
-    "integrity": "sha512-UdacWVOGRAzovATe4x9RvIxpjkQx5SBV7HHJG7YV8SHBMLSVc2CvSnqfJpFE6bUCflUmqqdHgWPN+CpEm050ew=="
+    "version": "0.7.1",
+    "resolved": "https://registry.npmjs.org/paseo-auto-pin/-/paseo-auto-pin-0.7.1.tgz",
+    "integrity": "sha512-F/c3gA1ItomadTFxwj7Aka2G88lKxObW++LKVPGTWyuvPsWJFqUca7PtWVO42oLTbZl4KfPTItHjFA5rNIElCQ=="
   },
   "repository": {
     "url": "https://github.com/stv1024/paseo-auto-pin",
-    "commit": "96241e1c3781bbc39aa91b2c17789592efa4c473"
+    "commit": "77f54e9c0265e74c057c278942e827aa431743cc"
   },
   "categories": [
     "workspaces",
@@ -18,7 +18,7 @@
   "submittedAt": "2026-09-25",
   "submittedBy": "stv1024",
   "publishedAt": "2026-09-25",
-  "reviewedAt": "2026-10-27T10:43:29Z",
+  "reviewedAt": "2026-12-21T13:07:06Z",
   "listing": {
     "media": [
       "https://cdn.jsdelivr.net/npm/paseo-auto-pin@0.6.0/assets/screenshot-panel.png",
