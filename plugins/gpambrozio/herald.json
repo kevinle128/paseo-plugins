@@ -3,13 +3,13 @@
   "artifact": {
     "kind": "npm",
     "package": "@gpambrozio/paseo-herald",
-    "version": "0.6.0",
-    "resolved": "https://registry.npmjs.org/@gpambrozio/paseo-herald/-/paseo-herald-0.6.0.tgz",
-    "integrity": "sha512-41qxQlmkN8d+RqodnkcYLba9dyaxa1f24SRaCJDCek4nBRSqFquAGeltD4jiMnRbp+TtyKwcF316eMg7aBWZMQ=="
+    "version": "0.10.0",
+    "resolved": "https://registry.npmjs.org/@gpambrozio/paseo-herald/-/paseo-herald-0.10.0.tgz",
+    "integrity": "sha512-rk/3Tx8XqKXbFiviDZ+2gOyFfqzPH94l9/f0qZrbx/HfLhR1AK7848Kd6GA6L5RhxBqvRsq8eMAkEl3eI9kaAg=="
   },
   "repository": {
     "url": "https://github.com/gpambrozio/paseo-plugins/tree/HEAD/herald",
-    "commit": "385af515bbaaeceb2a0dc0bc05b5b9a038b93c30"
+    "commit": "b4cd39b0b0600bc22fe1594d948ddb3b3446973b"
   },
   "categories": [
     "sidebar"
@@ -17,7 +17,7 @@
   "submittedAt": "2026-09-18",
   "submittedBy": "gpambrozio",
   "publishedAt": "2026-09-18",
-  "reviewedAt": "2026-10-08",
+  "reviewedAt": "2026-12-23T21:58:20Z",
   "listing": {
     "media": [
       "https://raw.githubusercontent.com/gpambrozio/paseo-plugins/385af515bbaaeceb2a0dc0bc05b5b9a038b93c30/herald/docs/panel.png",
