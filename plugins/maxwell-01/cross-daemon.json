@@ -3,12 +3,13 @@
   "artifact": {
     "kind": "npm",
     "package": "paseo-cross-daemon",
-    "version": "0.2.0",
-    "resolved": "https://registry.npmjs.org/paseo-cross-daemon/-/paseo-cross-daemon-0.2.0.tgz",
-    "integrity": "sha512-GpUr6i+6KdWHteav01E7HzeK0wDud53bn5rQpvh7D7X1D+94iGJOcE1d8W16ro5F2NRPG4wr/ImhiAAEFErpuw=="
+    "version": "0.11.0",
+    "resolved": "https://registry.npmjs.org/paseo-cross-daemon/-/paseo-cross-daemon-0.11.0.tgz",
+    "integrity": "sha512-UMivpEIYnWqV9aldDLLW9rfovpkFLhq5i1dlpsjxgTMN12SYhUMAlgjgB6mLiO4ytW2lSxakMovD+9KfriMpVA=="
   },
   "repository": {
-    "url": "https://github.com/maxwell-01/maxs-paseo-plugins/tree/HEAD/cross-daemon"
+    "url": "https://github.com/maxwell-01/maxs-paseo-plugins/tree/HEAD/cross-daemon",
+    "commit": "c14c040c3915a7f2e4d8419d64645d24162031a3"
   },
   "categories": [
     "orchestration"
@@ -16,7 +17,7 @@
   "submittedAt": "2026-09-27",
   "submittedBy": "maxwell-01",
   "publishedAt": "2026-09-27",
-  "reviewedAt": "2026-09-27",
+  "reviewedAt": "2026-12-15T13:35:04Z",
   "listing": {
     "media": []
   }
