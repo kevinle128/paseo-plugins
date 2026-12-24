@@ -3,13 +3,13 @@
   "artifact": {
     "kind": "npm",
     "package": "@omercnet/paseo-context-mode",
-    "version": "3.0.2",
-    "resolved": "https://registry.npmjs.org/@omercnet/paseo-context-mode/-/paseo-context-mode-3.0.2.tgz",
-    "integrity": "sha512-ZZnTJr04JdFRYrwrmT2kNtrBF6LTf+oYLmKFXZ55B530UDLDMGcUa4Rb0RcbkmvZAws383puUWoBXcqU7AESHg=="
+    "version": "5.2.2",
+    "resolved": "https://registry.npmjs.org/@omercnet/paseo-context-mode/-/paseo-context-mode-5.2.2.tgz",
+    "integrity": "sha512-dhCRKJfNaMeRHqyQsOmWgwRKyRoZubZ2uALbOpJKiFTf7Z1BGBh43+b+SRaAoJw2z//r6nNGidy9A2XKD9OFBw=="
   },
   "repository": {
     "url": "https://github.com/omercnet/paseo-plugins/tree/HEAD/context-mode",
-    "commit": "f1048d3cfa527a2c489fad2d1cdb799af6d8d2d1"
+    "commit": "19cd8b1e078c059729a5726d70bbd6c23c160054"
   },
   "categories": [
     "providers",
@@ -18,7 +18,7 @@
   "submittedAt": "2026-09-26",
   "submittedBy": "omercnet",
   "publishedAt": "2026-09-26",
-  "reviewedAt": "2026-10-27T21:25:36Z",
+  "reviewedAt": "2026-12-24T12:35:05Z",
   "listing": {
     "media": [
       "https://raw.githubusercontent.com/omercnet/paseo-plugins/10766d8374dd543ba36a66c2028c3ac3316c4633/context-mode/screenshot.png",
