@@ -3,9 +3,9 @@
   "artifact": {
     "kind": "npm",
     "package": "@drungrin/paseo-sbx",
-    "version": "0.1.1",
-    "resolved": "https://registry.npmjs.org/@drungrin/paseo-sbx/-/paseo-sbx-0.1.1.tgz",
-    "integrity": "sha512-fyiyneap2k4QVTTCyiButbMWqbB9PNisCKQoCMFOXtgSSvCxblz3kCN9+H0vkd7hgDX2CABL50ogaui9MTVs2w=="
+    "version": "0.4.4",
+    "resolved": "https://registry.npmjs.org/@drungrin/paseo-sbx/-/paseo-sbx-0.4.4.tgz",
+    "integrity": "sha512-syK4roslexR8srBiBByTFQgbl0iAod71EkK2WJ9EOZbo7G5RRIS5g0iNfhwEPK4NhWX2+x0BywXxOEGD+6AFCg=="
   },
   "repository": {
     "url": "https://github.com/drungrin/paseo-sbx"
@@ -18,5 +18,5 @@
   "submittedAt": "2026-10-27T14:45:48Z",
   "submittedBy": "drungrin",
   "publishedAt": "2026-10-27T23:31:30Z",
-  "reviewedAt": "2026-10-27T23:31:30Z"
+  "reviewedAt": "2026-12-15T13:24:10Z"
 }
