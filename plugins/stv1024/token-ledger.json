@@ -3,12 +3,13 @@
   "artifact": {
     "kind": "npm",
     "package": "paseo-token-ledger",
-    "version": "0.8.1",
-    "resolved": "https://registry.npmjs.org/paseo-token-ledger/-/paseo-token-ledger-0.8.1.tgz",
-    "integrity": "sha512-rkOJ7gZbgYeWVIEaACLkcRpBkJBL2WjtSNMTLT9HyogCd3L2Ql2kXtZf/05pAlpdryudhpHn5eg1MswyQXg3Kg=="
+    "version": "0.11.1",
+    "resolved": "https://registry.npmjs.org/paseo-token-ledger/-/paseo-token-ledger-0.11.1.tgz",
+    "integrity": "sha512-XMYe6EpLceDRtMmQQHW0XnkgFBbOIeKtm4o8KUNupls2WBDMWuocjeQxfKrPn4DS7DYn4sr6ujRotbaW+iVChw=="
   },
   "repository": {
-    "url": "https://github.com/stv1024/token-ledger"
+    "url": "https://github.com/stv1024/token-ledger",
+    "commit": "e898cc4f7158e97e8ea7449c3530c8c7d388df68"
   },
   "categories": [
     "sidebar"
@@ -16,5 +17,5 @@
   "submittedAt": "2026-09-29",
   "submittedBy": "stv1024",
   "publishedAt": "2026-09-29",
-  "reviewedAt": "2026-10-23T10:37:30Z"
+  "reviewedAt": "2026-12-15T13:44:44Z"
 }
