@@ -3,13 +3,13 @@
   "artifact": {
     "kind": "npm",
     "package": "paseo-kanban",
-    "version": "0.3.1",
-    "resolved": "https://registry.npmjs.org/paseo-kanban/-/paseo-kanban-0.3.1.tgz",
-    "integrity": "sha512-0E5Q0dK3Iadqc7aL/RVqnUSCaltKOREDJL2R6SNO8FJajlvT/FsFRRJhf+B1uTXOK21xgFkwC6GwCNRrYaFIuQ=="
+    "version": "0.3.3",
+    "resolved": "https://registry.npmjs.org/paseo-kanban/-/paseo-kanban-0.3.3.tgz",
+    "integrity": "sha512-y/22Bgs/FFih1GTmetzj6AoNKxzfQaQNO+zxVLloiUajspyA+aglSuCkPnCXIpp+dmo/sDORjMRZ+P1KO7sVsg=="
   },
   "repository": {
     "url": "https://github.com/breathi3552/paseo-kanban",
-    "commit": "8d7c522a089d2df7d54ea1fe9d00b29f512d9cab"
+    "commit": "235acd78d5ec00c3e8076ba22f1778d0d1954bc3"
   },
   "categories": [
     "workspaces",
@@ -18,7 +18,7 @@
   "submittedAt": "2026-10-13T17:21:59Z",
   "submittedBy": "breathi3552",
   "publishedAt": "2026-10-13T17:32:23Z",
-  "reviewedAt": "2026-10-24T19:33:45Z",
+  "reviewedAt": "2026-12-15T13:22:43Z",
   "listing": {
     "name": "Kanban",
     "icon": "https://raw.githubusercontent.com/breathi3552/paseo-kanban/7346239bb7161d661fd48717b9ddf4a1cadab464/assets/marketplace/icon.png",
