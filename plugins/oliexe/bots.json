@@ -3,12 +3,13 @@
   "artifact": {
     "kind": "npm",
     "package": "@oliexe/paseo-bots",
-    "version": "0.2.0",
-    "resolved": "https://registry.npmjs.org/@oliexe/paseo-bots/-/paseo-bots-0.2.0.tgz",
-    "integrity": "sha512-ClK2r+tzpKSTOHwdyGR+0sXJlM/JFi+kepi6Vbmm9VyaUSdsFegIwXJSJevTaO2Btt9wR4PVN7QcJ+LR1ZcROg=="
+    "version": "0.7.0",
+    "resolved": "https://registry.npmjs.org/@oliexe/paseo-bots/-/paseo-bots-0.7.0.tgz",
+    "integrity": "sha512-dFOMeH25B8jNDMjyKK+6t2M670YD4ld6PaKppYPHlQQZuLdtInxYFgIJijtUmEgI0jDBh9A7+F6TjKQk09li5A=="
   },
   "repository": {
-    "url": "https://github.com/oliexe/paseo-bots"
+    "url": "https://github.com/oliexe/paseo-bots",
+    "commit": "598a4240b5891c6ad9162ffed32273513210782b"
   },
   "categories": [
     "orchestration",
@@ -17,7 +18,7 @@
   "submittedAt": "2026-09-29",
   "submittedBy": "oliexe",
   "publishedAt": "2026-09-29",
-  "reviewedAt": "2026-09-29",
+  "reviewedAt": "2026-12-18T21:12:15Z",
   "listing": {
     "media": [
       "https://raw.githubusercontent.com/oliexe/paseo-bots/main/docs/splash.png",
