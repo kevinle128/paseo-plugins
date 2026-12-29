@@ -3,13 +3,13 @@
   "artifact": {
     "kind": "npm",
     "package": "paseo-defer",
-    "version": "2.4.0",
-    "resolved": "https://registry.npmjs.org/paseo-defer/-/paseo-defer-2.4.0.tgz",
-    "integrity": "sha512-V1MpHWTEE+utdayXl9vcXJhVoa7I9P6HFV3JyWUgLU0/1MHkEUvuDcrgy/aTidVJw0YNjm39i6nylgwny76+zg=="
+    "version": "4.3.5",
+    "resolved": "https://registry.npmjs.org/paseo-defer/-/paseo-defer-4.3.5.tgz",
+    "integrity": "sha512-9n8X2GgcAJrciFg1+TjQmF3A/ApezMIZSDNDkUf20tblSBPCjQh1xD49wU7/3gUui/O36dZaY4b8fh/IrYR2nw=="
   },
   "repository": {
     "url": "https://github.com/tomgrin10/paseo-defer",
-    "commit": "f16e97d2419dcdf51aa6646081c23198ae2975cc"
+    "commit": "b5b6bf7376fcc1379502e095fae61f857ff2c219"
   },
   "categories": [
     "utils"
@@ -17,7 +17,7 @@
   "submittedAt": "2026-09-10",
   "submittedBy": "tomgrin10",
   "publishedAt": "2026-09-10",
-  "reviewedAt": "2026-10-23T13:05:02Z",
+  "reviewedAt": "2026-12-29T01:09:29Z",
   "listing": {
     "name": "Defer",
     "media": [
