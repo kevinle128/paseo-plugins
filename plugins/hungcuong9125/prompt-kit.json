@@ -3,9 +3,9 @@
   "artifact": {
     "kind": "npm",
     "package": "paseo-prompt-kit",
-    "version": "0.7.0",
-    "resolved": "https://registry.npmjs.org/paseo-prompt-kit/-/paseo-prompt-kit-0.7.0.tgz",
-    "integrity": "sha512-+dXgrURnRSLz3goLJo0FDCaIL7XWQu0vaROEdp2ukDIcwCdv4dRc2QTzTBmUCei4pDizcGhy7MUZVAjGAPrcEw=="
+    "version": "0.9.1",
+    "resolved": "https://registry.npmjs.org/paseo-prompt-kit/-/paseo-prompt-kit-0.9.1.tgz",
+    "integrity": "sha512-/DBVhJj4S6iFeGcVO3FvTH+kUfcv1w4C+616mLbao7S0hmCJCOvfj2X2gzRzXu7wEJz1fr/eUNqMq/0hXpgI9w=="
   },
   "repository": {
     "url": "https://github.com/hungcuong9125/paseo-prompt-kit"
@@ -16,7 +16,7 @@
   "submittedAt": "2026-09-24",
   "submittedBy": "hungcuong9125",
   "publishedAt": "2026-09-24",
-  "reviewedAt": "2026-10-09",
+  "reviewedAt": "2026-12-24T22:01:12Z",
   "listing": {
     "name": "PromptKit",
     "media": [
