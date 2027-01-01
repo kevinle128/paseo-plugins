@@ -3,12 +3,12 @@
   "artifact": {
     "kind": "git",
     "remote": "https://github.com/kevinle128/paseo-slp-plugin.git",
-    "commit": "b9cbea13cc2d1a04fa53a25938d3b0e169351b1e",
+    "commit": "f896d6c2468b116e65eb43ff55bd79837836c936",
     "pluginPath": "plugin"
   },
   "repository": {
     "url": "https://github.com/kevinle128/paseo-slp-plugin",
-    "commit": "b9cbea13cc2d1a04fa53a25938d3b0e169351b1e"
+    "commit": "f896d6c2468b116e65eb43ff55bd79837836c936"
   },
   "categories": [
     "orchestration"
@@ -16,5 +16,5 @@
   "submittedAt": "2026-11-22T14:59:54Z",
   "submittedBy": "kevinle128",
   "publishedAt": "2026-11-23T07:09:55Z",
-  "reviewedAt": "2026-12-27T12:39:22Z"
+  "reviewedAt": "2027-01-01T14:50:18Z"
 }
