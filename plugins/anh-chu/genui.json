@@ -3,9 +3,9 @@
   "artifact": {
     "kind": "npm",
     "package": "paseo-plugin-genui",
-    "version": "0.2.1",
-    "resolved": "https://registry.npmjs.org/paseo-plugin-genui/-/paseo-plugin-genui-0.2.1.tgz",
-    "integrity": "sha512-bcLrbbJiqLYX2IR947JuSRTyBo2Kvc8bcY8Hkb2mR9vzORvoRG5Xq4pmalxqxtuVy65PFAvkhvHHTzm4Yjs6eg=="
+    "version": "0.4.1",
+    "resolved": "https://registry.npmjs.org/paseo-plugin-genui/-/paseo-plugin-genui-0.4.1.tgz",
+    "integrity": "sha512-EEoTSxMv4BvFA+FB1Qtz7vKPZ4lwGe0YsetsLIXHO2Od4+0Hc0kKG+sT1xyg6kC7so/2RsBSOi8SvFaoY/CAGg=="
   },
   "repository": {
     "url": "https://github.com/anh-chu/paseo-plugin-genui"
@@ -19,5 +19,5 @@
   "submittedAt": "2026-10-16T15:59:40Z",
   "submittedBy": "anh-chu",
   "publishedAt": "2026-10-17T21:08:46Z",
-  "reviewedAt": "2026-10-27T10:41:51Z"
+  "reviewedAt": "2026-12-21T23:37:39Z"
 }
