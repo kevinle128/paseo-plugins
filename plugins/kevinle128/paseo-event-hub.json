@@ -1,0 +1,19 @@
+{
+  "id": "kevinle128/paseo-event-hub",
+  "artifact": {
+    "kind": "git",
+    "remote": "https://github.com/kevinle128/paseo-event-hub.git",
+    "commit": "15ee5657688573f33de4587f4ab96547ea603bed"
+  },
+  "repository": {
+    "url": "https://github.com/kevinle128/paseo-event-hub",
+    "commit": "15ee5657688573f33de4587f4ab96547ea603bed"
+  },
+  "categories": [
+    "utils"
+  ],
+  "submittedAt": "2027-01-02T06:50:46Z",
+  "submittedBy": "kevinle128",
+  "publishedAt": "2027-01-02T06:50:46Z",
+  "reviewedAt": "2027-01-02T06:50:46Z"
+}
